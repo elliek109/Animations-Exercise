@@ -1,0 +1,108 @@
+div {
+  border: 10px solid darkcyan;
+  margin: 10px;
+  width: 150px;
+  height: 150px;
+}
+
+#red {
+  background-color: red;
+}
+
+#green {
+  background-color: green;
+}
+
+#blue {
+  background-color: blue;
+}
+
+#orange {
+  background-color: orange;
+}
+
+#purple {
+  background-color: purple;
+}
+
+#brown {
+  background-color: brown;
+}
+
+/* START BELOW THIS LINE */
+#red {
+    transition: transform 1s
+}
+#red:hover {
+    transition: 1s;
+    transform: scale(1.3)
+}
+#green {
+  transition: transform 4s ease-in-out;
+}
+#green:hover {
+  transform: rotate(360deg);
+  background-color: yellow;
+}
+#blue {
+  animation-name: expand;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+}
+@keyframes expand {
+  0% {
+    width: 150px;
+  }
+  25% {
+    width: 300px;
+  }
+  50% {
+    width: 450px;
+  }
+  100% {
+    width: 150px;
+  }
+}
+/* bonus */
+#orange {
+  transition: transform 5s ease-in-out;
+}
+#orange:hover {
+  transform: rotate(1080deg);
+}
+#purple {
+  border-radius: 0;
+  animation: morph-shape 5s alternate;
+  animation-fill-mode: forwards;
+}
+@keyframes morph-shape{
+  0% {
+    border-radius: 0;
+  }
+  100% {
+    border-radius: 50%;
+  }
+}
+#brown {
+  animation-name: chachaslide;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+}
+@keyframes chachaslide {
+  0% {
+    transform: translateX(0)
+  }
+  25% {
+    transform: translateX(200px);
+  }
+  50% {
+    transform: translateX(200px) translateY(-200px) rotateX(180deg)
+  }
+
+  75% {
+    transform: translateX(200px) translateY(0)
+  }
+  100% {
+    transform: translateX(0)
+  }
+}
